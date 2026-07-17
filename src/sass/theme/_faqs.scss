@@ -15,7 +15,7 @@
 			transform: translateY(-50%);
 			transform-origin: center;
 			transition: $transition-base;
-			background-image: $accordion-button-icon;
+			background-image: escape-svg($accordion-button-icon);
 			background-repeat: no-repeat;
 			background-size: 1.25rem;
 			background-position: center;
