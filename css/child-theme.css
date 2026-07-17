@@ -19079,12 +19079,13 @@ select.facetwp-dropdown {
   transform: translateY(-50%);
   transform-origin: center;
   transition: transform 0.2s ease-in-out;
-  background-image: var(--bs-accordion-btn-icon);
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#212529'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
   background-repeat: no-repeat;
   background-size: 1.25rem;
   background-position: center;
 }
 .wp-block-yoast-faq-block .schema-faq-question.faq-q-open::after, .wp-block-yoast-faq-block .schema-faq-question[aria-expanded=true]::after {
+  content: "";
   transform: translateY(-50%) rotate(180deg);
 }
 
