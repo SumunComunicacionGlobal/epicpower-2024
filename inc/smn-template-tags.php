@@ -211,12 +211,6 @@ function smn_get_product_excerpt( $product = null, $detail_field_keys = false ) 
 			$field_value = get_field($field['name'], $product->ID);
 			
 			if ($field['type'] === 'true_false') {
-				if ( current_user_can( 'manage_options' ) ) :
-					echo '<pre>';
-						print_r ( $field_value );
-						print_r ( $field );
-					echo '</pre>';
-				endif;
 				if ($field_value) {
 					if ( $field['ui_on_text'] ) {
 						$field_value = $field['ui_on_text'];
